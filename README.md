@@ -1,7 +1,10 @@
 # Quantum One-Liner Sprint
 
-[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Kikuk00/makefun-u-adzinsyariif-quantum-one-liner-sprint-fbe18676/rank.svg)](https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Kikuk00/makefun-u-adzinsyariif-quantum-one-liner-sprint-fbe18676/reward.svg)](https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Kikuk00/makefun-u-adzinsyariif-quantum-one-liner-sprint-fbe18676/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Kikuk00/makefun-u-adzinsyariif-quantum-one-liner-sprint-fbe18676/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+
+
 
 Entry for the [Quantum One-Liner Sprint](https://make.fun/c/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) bounty on make.fun — one funny line, spoken about a quantum computer, on entanglement.
 
